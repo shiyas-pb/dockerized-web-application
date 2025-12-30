@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dockerized Web Application</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+    }
+
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .card-content p {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      line-height: 1.6;
+    }
+
+    .cta {
+      margin-top: 80px;
+      text-align: center;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: opacity 0.3s ease;
+    }
+
+    .cta a:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      margin-top: 100px;
+      padding: 20px;
+      text-align: center;
+      background: rgba(0,0,0,0.3);
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Dockerized Web Application</h1>
+  <p>Modern UI • Containerized • Production-ready foundation</p>
+</header>
+
+<section class="container">
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Docker">
+      <div class="card-content">
+        <h3>Containerized Architecture</h3>
+        <p>
+          This application runs entirely inside a Docker container, ensuring
+          portability, consistency, and predictable deployments across environments.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80" alt="DevOps">
+      <div class="card-content">
+        <h3>DevOps Ready</h3>
+        <p>
+          Designed as a clean base for CI/CD pipelines, infrastructure automation,
+          and cloud-native deployments.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" alt="Cloud">
+      <div class="card-content">
+        <h3>Cloud Friendly</h3>
+        <p>
+          Easily deployable to AWS, Azure, GCP, or on-prem environments with
+          minimal changes.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cta">
+    <a href="#">Explore the Project</a>
+  </div>
+</section>
+
+<footer>
+  © 2025 Dockerized Web Application • Built with Docker & NGINX
+</footer>
+
+</body>
+</html>
+
